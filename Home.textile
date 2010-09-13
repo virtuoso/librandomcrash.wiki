@@ -3,3 +3,6 @@ The goal of librandomcrash is to provide an ultimate software testing tool.
 To achieve this, librandomcrash (LRC) will intercept library calls of all sorts (mainly C library, but we'll see what's next), tamper with return values and buffers and record how programs react. It assumes several modes of operation, only one of which is actually random.
 
 Implementation-wise, the goal is to be modular enough to allow for extending LRC's applets (or "handlers") library with maximum ease.
+
+IRC: #lrc-devel @ irc.freenode.org
+BTS: http://virtuoso.lighthouseapp.com/projects/46433-librandomcrash/overview
