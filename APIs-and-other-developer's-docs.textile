@@ -1,0 +1,2 @@
+From the source code repository:
+* "overrides":http://github.com/virtuoso/librandomcrash/blob/something/0/doc/overrides.txt
