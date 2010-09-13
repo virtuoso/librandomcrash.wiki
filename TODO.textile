@@ -1,0 +1,5 @@
+* tidy up symbols.awk
+* add fall-through wrappers/helpers for the libc functions that LRC needs to use
+* sort out accounting handlers
+* add more docs, on handlers and whatnot
+* write more handlers
