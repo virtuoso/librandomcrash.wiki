@@ -1,4 +1,4 @@
-The goal of librandomcrash is to provide an ultimate software testing tool.
+The goal of librandomcrash is to provide an ultimate software testing tool for userspace software by means of *fault injection*.
 
 To achieve this, librandomcrash (LRC) will intercept library calls of all sorts (mainly C library, but we'll see what's next), tamper with return values and buffers and record how programs react. It assumes several modes of operation, only one of which is actually random.
 
