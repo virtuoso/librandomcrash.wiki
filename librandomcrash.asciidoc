@@ -4,6 +4,25 @@ To achieve this, librandomcrash (LRC) will intercept library calls of all sorts 
 
 Implementation-wise, the goal is to be modular enough to allow for extending LRC's applets (or "handlers") library with maximum ease.
 
+Example usage (see how output is case-randomized):
+
+[source,bash]
+----
+$ launcher/randomcrash -l -- /bin/cat /etc/fstab
+
+# /ETC/fSTaB: Static fILe sYSTEm iNFOrMaTION.
+#
+# UsE 'BlkiD' tO PrINT ThE UniVeRsally UnIque IdentIFier FOr a
+# deVICe; THIS MAY Be UsEd WitH UUId= As a mOrE RObusT Way to nAME DevICeS
+# tHAT WorKS EveN If disks ARe AdDeD And RemOved. See fsTAb(5).
+#
+# <File sYstem> <mounT poINT>   <TYPE>  <opTions>       <dUmp>  <paSs>
+# / WAs On /dEv/sda3 dUring iNStAllaTion
+UUId=B8bF8D69-7607-4997-Be86-d7b049130003 /               eXT4    ErrOrs=rEMounT-ro 0       1
+# /BOoT WaS ON /DeV/SDA1 DURIng InStalLAtiOn
+UUID=a40AF792-E15D-46db-8576-175950869Ba3 /booT           ext4    DEFAuLTS        0       2
+----
+
 IRC: #lrc-devel @ irc.freenode.org
 
 BTS: [[lrc @ lighthouse|http://virtuoso.lighthouseapp.com/projects/46433-librandomcrash/overview]]
